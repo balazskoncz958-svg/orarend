@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Órarend</title>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="options">
+
+    <label>
+        <input type="radio" name="lesson" value="h45" checked>
+        Normál (45')
+    </label>
+
+    <label>
+        <input type="radio" name="lesson" value="h40">
+        Rövidített (40')
+    </label>
+
+    <label>
+        <input type="radio" name="lesson" value="h35">
+        Rövidített (35')
+    </label>
+
+</div>
+
+<h1 id="clock"></h1>
+
+<p id="status"></p>
+
+<button id="refresh">Frissítés</button>
+</div>
+
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
