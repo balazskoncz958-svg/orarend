@@ -16,7 +16,7 @@ body {
     color: #222;
 }
 
-/* Fő kártya */
+
 .container {
     width: 100%;
     max-width: 600px;
@@ -26,7 +26,7 @@ body {
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
 }
 
-/* Rádiógombok */
+
 .options {
     display: flex;
     justify-content: space-between;
@@ -51,7 +51,7 @@ body {
     cursor: pointer;
 }
 
-/* Óra */
+
 #clock {
     text-align: center;
     font-size: 36px;
@@ -60,7 +60,7 @@ body {
     color: #111;
 }
 
-/* Aktuális információ */
+
 #status {
     text-align: center;
     font-size: 19px;
@@ -74,7 +74,7 @@ body {
     font-size: 22px;
 }
 
-/* Frissítés gomb */
+
 button {
     background-color: #4285ed;
     color: white;
@@ -95,7 +95,7 @@ button:active {
     transform: scale(0.97);
 }
 
-/* Mobilnézet */
+
 @media (max-width: 500px) {
 
     body {

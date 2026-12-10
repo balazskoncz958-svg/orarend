@@ -9,7 +9,7 @@ export function getRules(data) {
 
     let selectedRules = data.h45.rules;
 
-    // Aktuális idő megjelenítése
+
     function updateClock() {
         const now = new Date();
 
@@ -21,7 +21,7 @@ export function getRules(data) {
         return `${hours}:${minutes}`;
     }
 
-    // Órarend ellenőrzése
+
     function render() {
 
         const currentTime = updateClock();
@@ -58,7 +58,7 @@ export function getRules(data) {
         }
     }
 
-    // Rádiógombok kezelése
+
     radios.forEach(radio => {
 
         radio.addEventListener('change', () => {
@@ -71,10 +71,10 @@ export function getRules(data) {
 
     });
 
-    // Frissítés gomb
+
     refresh.addEventListener('click', render);
 
-    // Automatikus frissítés
+
     render();
 
     setInterval(render, 1000);
